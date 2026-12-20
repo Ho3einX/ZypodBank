@@ -1,0 +1,1082 @@
+{
+  "AIChat": [
+    {
+      "method": "GET",
+      "name": "GetConversationHistory",
+      "path": "/api/AIChat/GetConversationHistory"
+    },
+    {
+      "method": "POST",
+      "name": "LikeMessage",
+      "path": "/api/AIChat/LikeMessage"
+    },
+    {
+      "method": "POST",
+      "name": "SendMessage",
+      "path": "/api/AIChat/SendMessage"
+    }
+  ],
+  "Account": [
+    {
+      "method": "GET",
+      "name": "CheckAuthorizationLevel",
+      "path": "/api/Account/CheckAuthorizationLevel"
+    },
+    {
+      "method": "GET",
+      "name": "CheckUserAuthorization",
+      "path": "/api/Account/CheckUserAuthorization"
+    },
+    {
+      "method": "GET",
+      "name": "GetInquiryStatus",
+      "path": "/api/Account/GetInquiryStatus"
+    },
+    {
+      "method": "GET",
+      "name": "GetMyProfile",
+      "path": "/api/Account/GetMyProfile"
+    },
+    {
+      "method": "GET",
+      "name": "GetSayyahStatus",
+      "path": "/api/Account/GetSayyahStatus"
+    },
+    {
+      "method": "GET",
+      "name": "MatchingMobileNumberWithNationalCode",
+      "path": "/api/Account/MatchingMobileNumberWithNationalCode"
+    },
+    {
+      "method": "POST",
+      "name": "AuthenticateThroughSso",
+      "path": "/api/Account/AuthenticateThroughSso"
+    },
+    {
+      "method": "POST",
+      "name": "AutoLoginService",
+      "path": "/api/Account/AutoLoginService"
+    },
+    {
+      "method": "POST",
+      "name": "CreateParentDepositAccount",
+      "path": "/api/Account/CreateParentDepositAccount"
+    },
+    {
+      "method": "POST",
+      "name": "ParentSayyahResendOtp",
+      "path": "/api/Account/ParentSayyahResendOtp"
+    },
+    {
+      "method": "POST",
+      "name": "ParentSayyahVerifyOtp",
+      "path": "/api/Account/ParentSayyahVerifyOtp"
+    },
+    {
+      "method": "POST",
+      "name": "RefreshToken",
+      "path": "/api/Account/RefreshToken"
+    },
+    {
+      "method": "POST",
+      "name": "RequestOtp",
+      "path": "/api/Account/RequestOtp"
+    },
+    {
+      "method": "POST",
+      "name": "RevokeToken",
+      "path": "/api/Account/RevokeToken"
+    },
+    {
+      "method": "POST",
+      "name": "UpdateMyProfile",
+      "path": "/api/Account/UpdateMyProfile"
+    },
+    {
+      "method": "POST",
+      "name": "UpdateMyProfileImage",
+      "path": "/api/Account/UpdateMyProfileImage"
+    },
+    {
+      "method": "POST",
+      "name": "VerifyByVideo",
+      "path": "/api/Account/VerifyByVideo"
+    },
+    {
+      "method": "POST",
+      "name": "VerifyOtp",
+      "path": "/api/Account/VerifyOtp"
+    },
+    {
+      "method": "POST",
+      "name": "ZybankChildLogin",
+      "path": "/api/Account/ZybankChildLogin"
+    },
+    {
+      "method": "POST",
+      "name": "ZybankRequestOtp",
+      "path": "/api/Account/ZybankRequestOtp"
+    },
+    {
+      "method": "POST",
+      "name": "ZybankVerifyOtp",
+      "path": "/api/Account/ZybankVerifyOtp"
+    }
+  ],
+  "AutomatedActionSettings": [
+    {
+      "method": "GET",
+      "name": "GetAutomatedActionsDepositsForDestination",
+      "path": "/api/AutomatedActionSettings/GetAutomatedActionsDepositsForDestination"
+    },
+    {
+      "method": "GET",
+      "name": "GetAutomatedActionsForDestination",
+      "path": "/api/AutomatedActionSettings/GetAutomatedActionsForDestination"
+    },
+    {
+      "method": "POST",
+      "name": "Create",
+      "path": "/api/AutomatedActionSettings/Create"
+    },
+    {
+      "method": "POST",
+      "name": "Deactive",
+      "path": "/api/AutomatedActionSettings/Deactive"
+    }
+  ],
+  "BaseInfo": [
+    {
+      "method": "GET",
+      "name": "ApplicationIntroducing",
+      "path": "/api/BaseInfo/ApplicationIntroducing"
+    },
+    {
+      "method": "GET",
+      "name": "GetAccessoryInfo",
+      "path": "/api/BaseInfo/GetAccessoryInfo"
+    },
+    {
+      "method": "GET",
+      "name": "GetAdulthoodGuide",
+      "path": "/api/BaseInfo/GetAdulthoodGuide"
+    },
+    {
+      "method": "GET",
+      "name": "GetAllCampaign",
+      "path": "/api/BaseInfo/GetAllCampaign"
+    },
+    {
+      "method": "GET",
+      "name": "GetApplicationFeaturesInfo",
+      "path": "/api/BaseInfo/GetApplicationFeaturesInfo"
+    },
+    {
+      "method": "GET",
+      "name": "GetApplicationInfo",
+      "path": "/api/BaseInfo/GetApplicationInfo"
+    },
+    {
+      "method": "GET",
+      "name": "GetBanner",
+      "path": "/api/BaseInfo/GetBanner"
+    },
+    {
+      "method": "GET",
+      "name": "GetCardTypeGuide",
+      "path": "/api/BaseInfo/GetCardTypeGuide"
+    },
+    {
+      "method": "GET",
+      "name": "GetFaq",
+      "path": "/api/BaseInfo/GetFaq"
+    },
+    {
+      "method": "GET",
+      "name": "GetFaqByTaxonomy",
+      "path": "/api/BaseInfo/GetFaqByTaxonomy"
+    },
+    {
+      "method": "GET",
+      "name": "GetFaqCategory",
+      "path": "/api/BaseInfo/GetFaqCategory"
+    },
+    {
+      "method": "GET",
+      "name": "GetFaqTaxonomy",
+      "path": "/api/BaseInfo/GetFaqTaxonomy"
+    },
+    {
+      "method": "GET",
+      "name": "GetFaqTaxonomyByCategory",
+      "path": "/api/BaseInfo/GetFaqTaxonomyByCategory"
+    },
+    {
+      "method": "GET",
+      "name": "GetGuideInfo",
+      "path": "/api/BaseInfo/GetGuideInfo"
+    },
+    {
+      "method": "GET",
+      "name": "GetHealthServices",
+      "path": "/api/BaseInfo/GetHealthServices"
+    },
+    {
+      "method": "GET",
+      "name": "GetInvestmentGuide",
+      "path": "/api/BaseInfo/GetInvestmentGuide"
+    },
+    {
+      "method": "GET",
+      "name": "GetPiggyGuide",
+      "path": "/api/BaseInfo/GetPiggyGuide"
+    },
+    {
+      "method": "GET",
+      "name": "GetRules",
+      "path": "/api/BaseInfo/GetRules"
+    },
+    {
+      "method": "POST",
+      "name": "BookmarkCmsContent",
+      "path": "/api/BaseInfo/BookmarkCmsContent"
+    },
+    {
+      "method": "POST",
+      "name": "GetAccessoryInfo",
+      "path": "/api/BaseInfo/GetAccessoryInfo"
+    },
+    {
+      "method": "POST",
+      "name": "LikeCmsContent",
+      "path": "/api/BaseInfo/LikeCmsContent"
+    },
+    {
+      "method": "POST",
+      "name": "RateCmsContent",
+      "path": "/api/BaseInfo/RateCmsContent"
+    }
+  ],
+  "Card": [
+    {
+      "method": "GET",
+      "name": "GetAllChildCards",
+      "path": "/api/Card/GetAllChildCards"
+    },
+    {
+      "method": "GET",
+      "name": "GetAllowedGroupCard",
+      "path": "/api/Card/GetAllowedGroupCard"
+    },
+    {
+      "method": "GET",
+      "name": "GetBaseCardInfo",
+      "path": "/api/Card/GetBaseCardInfo"
+    },
+    {
+      "method": "GET",
+      "name": "GetCardDesign",
+      "path": "/api/Card/GetCardDesign"
+    },
+    {
+      "method": "GET",
+      "name": "GetCardIssuanceEligibility",
+      "path": "/api/Card/GetCardIssuanceEligibility"
+    },
+    {
+      "method": "GET",
+      "name": "GetEligibleCardType",
+      "path": "/api/Card/GetEligibleCardType"
+    },
+    {
+      "method": "GET",
+      "name": "GetUserCardRequestInfo",
+      "path": "/api/Card/GetUserCardRequestInfo"
+    },
+    {
+      "method": "POST",
+      "name": "AddUserCardRequestInfo",
+      "path": "/api/Card/AddUserCardRequestInfo"
+    },
+    {
+      "method": "POST",
+      "name": "ChangeCardPin",
+      "path": "/api/Card/ChangeCardPin"
+    },
+    {
+      "method": "POST",
+      "name": "ChangeCardPinByUser",
+      "path": "/api/Card/ChangeCardPinByUser"
+    },
+    {
+      "method": "POST",
+      "name": "DisableCard",
+      "path": "/api/Card/DisableCard"
+    },
+    {
+      "method": "POST",
+      "name": "GenerateEncryptedAccessoryRedirectUrl",
+      "path": "/api/Card/GenerateEncryptedAccessoryRedirectUrl"
+    },
+    {
+      "method": "POST",
+      "name": "IssueChildCard",
+      "path": "/api/Card/IssueChildCard"
+    },
+    {
+      "method": "POST",
+      "name": "IssueLogicalAndPhysicalCard",
+      "path": "/api/Card/IssueLogicalAndPhysicalCard"
+    },
+    {
+      "method": "POST",
+      "name": "IssueLogicalAndPhysicalReplicaCard",
+      "path": "/api/Card/IssueLogicalAndPhysicalReplicaCard"
+    },
+    {
+      "method": "POST",
+      "name": "IssuePhysicalCard",
+      "path": "/api/Card/IssuePhysicalCard"
+    },
+    {
+      "method": "POST",
+      "name": "RequestActivation",
+      "path": "/api/Card/RequestActivation"
+    },
+    {
+      "method": "POST",
+      "name": "VerifyActivation",
+      "path": "/api/Card/VerifyActivation"
+    }
+  ],
+  "Chat": [
+    {
+      "method": "GET",
+      "name": "UpdateThread",
+      "path": "/api/Chat/UpdateThread"
+    },
+    {
+      "method": "POST",
+      "name": "CreateThread",
+      "path": "/api/Chat/CreateThread"
+    },
+    {
+      "method": "POST",
+      "name": "UpdateThreadTitle",
+      "path": "/api/Chat/UpdateThreadTitle"
+    }
+  ],
+  "ChatSurvey": [
+    {
+      "method": "GET",
+      "name": "GetChatSurvey",
+      "path": "/api/ChatSurvey/GetChatSurvey"
+    },
+    {
+      "method": "POST",
+      "name": "AddRate",
+      "path": "/api/ChatSurvey/AddRate"
+    }
+  ],
+  "Delivery": [
+    {
+      "method": "GET",
+      "name": "GetAddressByPostalCode",
+      "path": "/api/Delivery/GetAddressByPostalCode"
+    },
+    {
+      "method": "GET",
+      "name": "GetCardOrder",
+      "path": "/api/Delivery/GetCardOrder"
+    },
+    {
+      "method": "POST",
+      "name": "ChangeOrderDeliveryStatus",
+      "path": "/api/Delivery/ChangeOrderDeliveryStatus"
+    },
+    {
+      "method": "POST",
+      "name": "CreateNewOrderForReturnedOrder",
+      "path": "/api/Delivery/CreateNewOrderForReturnedOrder"
+    },
+    {
+      "method": "POST",
+      "name": "GenerateEncryptedAccessoryTrackingRedirectUrl",
+      "path": "/api/Delivery/GenerateEncryptedAccessoryTrackingRedirectUrl"
+    }
+  ],
+  "Family": [
+    {
+      "method": "GET",
+      "name": "GetChildInquiries",
+      "path": "/api/Family/GetChildInquiries"
+    },
+    {
+      "method": "GET",
+      "name": "GetChildProfileData",
+      "path": "/api/Family/GetChildProfileData"
+    },
+    {
+      "method": "GET",
+      "name": "GetChildSayyah",
+      "path": "/api/Family/GetChildSayyah"
+    },
+    {
+      "method": "GET",
+      "name": "GetMyFamilyRelations",
+      "path": "/api/Family/GetMyFamilyRelations"
+    },
+    {
+      "method": "POST",
+      "name": "AddSpouse",
+      "path": "/api/Family/AddSpouse"
+    },
+    {
+      "method": "POST",
+      "name": "AuthorizeChild",
+      "path": "/api/Family/AuthorizeChild"
+    },
+    {
+      "method": "POST",
+      "name": "ChildSayyahResendOtp",
+      "path": "/api/Family/ChildSayyahResendOtp"
+    },
+    {
+      "method": "POST",
+      "name": "ChildSayyahVerifyOtp",
+      "path": "/api/Family/ChildSayyahVerifyOtp"
+    },
+    {
+      "method": "POST",
+      "name": "CreateChild",
+      "path": "/api/Family/CreateChild"
+    },
+    {
+      "method": "POST",
+      "name": "CreateChildDepositAccount",
+      "path": "/api/Family/CreateChildDepositAccount"
+    },
+    {
+      "method": "POST",
+      "name": "CreateDigitalAccountForChild",
+      "path": "/api/Family/CreateDigitalAccountForChild"
+    },
+    {
+      "method": "POST",
+      "name": "DeactiveChild",
+      "path": "/api/Family/DeactiveChild"
+    },
+    {
+      "method": "POST",
+      "name": "GrantPermission",
+      "path": "/api/Family/GrantPermission"
+    },
+    {
+      "method": "POST",
+      "name": "PrepareForChildAuthorization",
+      "path": "/api/Family/PrepareForChildAuthorization"
+    },
+    {
+      "method": "POST",
+      "name": "RejectPermission",
+      "path": "/api/Family/RejectPermission"
+    },
+    {
+      "method": "POST",
+      "name": "RequestPermission",
+      "path": "/api/Family/RequestPermission"
+    },
+    {
+      "method": "POST",
+      "name": "RetryToCreateDigitalAccount",
+      "path": "/api/Family/RetryToCreateDigitalAccount"
+    },
+    {
+      "method": "POST",
+      "name": "UpdateChild",
+      "path": "/api/Family/UpdateChild"
+    },
+    {
+      "method": "POST",
+      "name": "UpdateProfileImageOfChild",
+      "path": "/api/Family/UpdateProfileImageOfChild"
+    },
+    {
+      "method": "POST",
+      "name": "VerifyParentChildRelationships",
+      "path": "/api/Family/VerifyParentChildRelationships"
+    }
+  ],
+  "HealthInsurancePlan": [
+    {
+      "method": "GET",
+      "name": "GetAll",
+      "path": "/api/HealthInsurancePlan/GetAll"
+    },
+    {
+      "method": "GET",
+      "name": "GetById",
+      "path": "/api/HealthInsurancePlan/GetById"
+    },
+    {
+      "method": "GET",
+      "name": "GetSubscriptions",
+      "path": "/api/HealthInsurancePlan/GetSubscriptions"
+    },
+    {
+      "method": "POST",
+      "name": "Subscribe",
+      "path": "/api/HealthInsurancePlan/Subscribe"
+    }
+  ],
+  "Loan": [
+    {
+      "method": "GET",
+      "name": "CalculateInstallments",
+      "path": "/api/Loan/CalculateInstallments"
+    },
+    {
+      "method": "GET",
+      "name": "GetAllMyChildrenLoans",
+      "path": "/api/Loan/GetAllMyChildrenLoans"
+    },
+    {
+      "method": "GET",
+      "name": "GetAvailableLoan",
+      "path": "/api/Loan/GetAvailableLoan"
+    },
+    {
+      "method": "GET",
+      "name": "GetLoanItemInvoiceList",
+      "path": "/api/Loan/GetLoanItemInvoiceList"
+    },
+    {
+      "method": "GET",
+      "name": "GetMyChildrenLoanInstallments",
+      "path": "/api/Loan/GetMyChildrenLoanInstallments"
+    },
+    {
+      "method": "GET",
+      "name": "GetOpenSubscriptionForMyChild",
+      "path": "/api/Loan/GetOpenSubscriptionForMyChild"
+    },
+    {
+      "method": "GET",
+      "name": "LoanCalculator",
+      "path": "/api/Loan/LoanCalculator"
+    },
+    {
+      "method": "POST",
+      "name": "LoanPreSettlement",
+      "path": "/api/Loan/LoanPreSettlement"
+    },
+    {
+      "method": "POST",
+      "name": "PayInstallment",
+      "path": "/api/Loan/PayInstallment"
+    }
+  ],
+  "LoanContract": [
+    {
+      "method": "GET",
+      "name": "GetAgreements",
+      "path": "/api/LoanContract/GetAgreements"
+    },
+    {
+      "method": "GET",
+      "name": "GetLoanContractsSummary",
+      "path": "/api/LoanContract/GetLoanContractsSummary"
+    },
+    {
+      "method": "GET",
+      "name": "GetMyChildrenLoanContractSubscription",
+      "path": "/api/LoanContract/GetMyChildrenLoanContractSubscription"
+    },
+    {
+      "method": "POST",
+      "name": "AddUserToLoanContract",
+      "path": "/api/LoanContract/AddUserToLoanContract"
+    },
+    {
+      "method": "POST",
+      "name": "ConfirmAgreements",
+      "path": "/api/LoanContract/ConfirmAgreements"
+    },
+    {
+      "method": "POST",
+      "name": "RemoveUserFromLoanContract",
+      "path": "/api/LoanContract/RemoveUserFromLoanContract"
+    },
+    {
+      "method": "POST",
+      "name": "VerifyAgreements",
+      "path": "/api/LoanContract/VerifyAgreements"
+    }
+  ],
+  "LoanInquiry": [
+    {
+      "method": "GET",
+      "name": "GetStatus",
+      "path": "/api/LoanInquiry/GetStatus"
+    },
+    {
+      "method": "POST",
+      "name": "InquiryRequest",
+      "path": "/api/LoanInquiry/InquiryRequest"
+    }
+  ],
+  "Locale": [
+    {
+      "method": "GET",
+      "name": "GetCities",
+      "path": "/api/Locale/GetCities"
+    },
+    {
+      "method": "GET",
+      "name": "GetStates",
+      "path": "/api/Locale/GetStates"
+    }
+  ],
+  "LongTermDeposit": [
+    {
+      "method": "GET",
+      "name": "GetDepositTransactions",
+      "path": "/api/LongTermDeposit/GetDepositTransactions"
+    },
+    {
+      "method": "POST",
+      "name": "CreateForChildFromParentWallet",
+      "path": "/api/LongTermDeposit/CreateForChildFromParentWallet"
+    },
+    {
+      "method": "POST",
+      "name": "TransferFromDepositToChildWallet",
+      "path": "/api/LongTermDeposit/TransferFromDepositToChildWallet"
+    },
+    {
+      "method": "POST",
+      "name": "TransferFromMyWalletToDeposit",
+      "path": "/api/LongTermDeposit/TransferFromMyWalletToDeposit"
+    }
+  ],
+  "Lottery": [
+    {
+      "method": "GET",
+      "name": "GetAllLotteries",
+      "path": "/api/Lottery/GetAllLotteries"
+    },
+    {
+      "method": "GET",
+      "name": "GetRewardsOfLottery",
+      "path": "/api/Lottery/GetRewardsOfLottery"
+    },
+    {
+      "method": "GET",
+      "name": "GetWinners",
+      "path": "/api/Lottery/GetWinners"
+    }
+  ],
+  "Message": [
+    {
+      "method": "GET",
+      "name": "GetUserMessage",
+      "path": "/api/Message/GetUserMessage"
+    },
+    {
+      "method": "POST",
+      "name": "See",
+      "path": "/api/Message/See"
+    }
+  ],
+  "ParentingContent": [
+    {
+      "method": "GET",
+      "name": "CanUserAskQuestion",
+      "path": "/api/ParentingContent/CanUserAskQuestion"
+    },
+    {
+      "method": "GET",
+      "name": "GetAgeRelatedSuggestedContents",
+      "path": "/api/ParentingContent/GetAgeRelatedSuggestedContents"
+    },
+    {
+      "method": "GET",
+      "name": "GetAllQuestionsList",
+      "path": "/api/ParentingContent/GetAllQuestionsList"
+    },
+    {
+      "method": "GET",
+      "name": "GetAllStoryList",
+      "path": "/api/ParentingContent/GetAllStoryList"
+    },
+    {
+      "method": "GET",
+      "name": "GetMyBookmarkedQuestions",
+      "path": "/api/ParentingContent/GetMyBookmarkedQuestions"
+    },
+    {
+      "method": "GET",
+      "name": "GetMyBookmarkedSuggestedContents",
+      "path": "/api/ParentingContent/GetMyBookmarkedSuggestedContents"
+    },
+    {
+      "method": "GET",
+      "name": "GetMyQuestionsList",
+      "path": "/api/ParentingContent/GetMyQuestionsList"
+    },
+    {
+      "method": "GET",
+      "name": "GetParentingCategories",
+      "path": "/api/ParentingContent/GetParentingCategories"
+    },
+    {
+      "method": "GET",
+      "name": "GetQuestionById",
+      "path": "/api/ParentingContent/GetQuestionById"
+    },
+    {
+      "method": "GET",
+      "name": "GetQuestionPromotionModels",
+      "path": "/api/ParentingContent/GetQuestionPromotionModels"
+    },
+    {
+      "method": "GET",
+      "name": "GetStoryById",
+      "path": "/api/ParentingContent/GetStoryById"
+    },
+    {
+      "method": "GET",
+      "name": "GetSuggestedContentById",
+      "path": "/api/ParentingContent/GetSuggestedContentById"
+    },
+    {
+      "method": "GET",
+      "name": "GetSuggestedContents",
+      "path": "/api/ParentingContent/GetSuggestedContents"
+    },
+    {
+      "method": "POST",
+      "name": "AskQuestion",
+      "path": "/api/ParentingContent/AskQuestion"
+    }
+  ],
+  "Piggy": [
+    {
+      "method": "GET",
+      "name": "GetAccountBill",
+      "path": "/api/Piggy/GetAccountBill"
+    },
+    {
+      "method": "GET",
+      "name": "GetChildPiggy",
+      "path": "/api/Piggy/GetChildPiggy"
+    },
+    {
+      "method": "GET",
+      "name": "GetCredit",
+      "path": "/api/Piggy/GetCredit"
+    },
+    {
+      "method": "GET",
+      "name": "GetIcons",
+      "path": "/api/Piggy/GetIcons"
+    },
+    {
+      "method": "GET",
+      "name": "GetLotteryPiggyScore",
+      "path": "/api/Piggy/GetLotteryPiggyScore"
+    },
+    {
+      "method": "GET",
+      "name": "GetMyChildrenPiggies",
+      "path": "/api/Piggy/GetMyChildrenPiggies"
+    },
+    {
+      "method": "GET",
+      "name": "GetPiggyById",
+      "path": "/api/Piggy/GetPiggyById"
+    },
+    {
+      "method": "POST",
+      "name": "Break",
+      "path": "/api/Piggy/Break"
+    },
+    {
+      "method": "POST",
+      "name": "CreateChildPiggy",
+      "path": "/api/Piggy/CreateChildPiggy"
+    },
+    {
+      "method": "POST",
+      "name": "CreateLotteryPiggyForChild",
+      "path": "/api/Piggy/CreateLotteryPiggyForChild"
+    },
+    {
+      "method": "POST",
+      "name": "Deposit",
+      "path": "/api/Piggy/Deposit"
+    },
+    {
+      "method": "POST",
+      "name": "Update",
+      "path": "/api/Piggy/Update"
+    },
+    {
+      "method": "POST",
+      "name": "VerifyDeposit",
+      "path": "/api/Piggy/VerifyDeposit"
+    }
+  ],
+  "Referrer": [
+    {
+      "method": "GET",
+      "name": "GetMyReferrers",
+      "path": "/api/Referrer/GetMyReferrers"
+    },
+    {
+      "method": "GET",
+      "name": "GetReferrerOfUser",
+      "path": "/api/Referrer/GetReferrerOfUser"
+    },
+    {
+      "method": "GET",
+      "name": "GetReferrerRewardInfoOfUser",
+      "path": "/api/Referrer/GetReferrerRewardInfoOfUser"
+    },
+    {
+      "method": "GET",
+      "name": "GetReferrerStepsInfo",
+      "path": "/api/Referrer/GetReferrerStepsInfo"
+    },
+    {
+      "method": "POST",
+      "name": "AddReferrer",
+      "path": "/api/Referrer/AddReferrer"
+    },
+    {
+      "method": "POST",
+      "name": "CreateWithUserToken",
+      "path": "/api/Referrer/CreateWithUserToken"
+    },
+    {
+      "method": "POST",
+      "name": "RegisterGiftCode",
+      "path": "/api/Referrer/RegisterGiftCode"
+    }
+  ],
+  "ShopCenter": [
+    {
+      "method": "GET",
+      "name": "GetBranchById",
+      "path": "/api/ShopCenter/GetBranchById"
+    },
+    {
+      "method": "GET",
+      "name": "GetBranches",
+      "path": "/api/ShopCenter/GetBranches"
+    },
+    {
+      "method": "GET",
+      "name": "GetPreregisterOneClickProduct",
+      "path": "/api/ShopCenter/GetPreregisterOneClickProduct"
+    },
+    {
+      "method": "GET",
+      "name": "GetProductToSell",
+      "path": "/api/ShopCenter/GetProductToSell"
+    },
+    {
+      "method": "POST",
+      "name": "BuyOneClickProduct",
+      "path": "/api/ShopCenter/BuyOneClickProduct"
+    },
+    {
+      "method": "POST",
+      "name": "CancelPreregisterOneClickProduct",
+      "path": "/api/ShopCenter/CancelPreregisterOneClickProduct"
+    },
+    {
+      "method": "POST",
+      "name": "PreregisterOneClickProduct",
+      "path": "/api/ShopCenter/PreregisterOneClickProduct"
+    },
+    {
+      "method": "POST",
+      "name": "VerifyBlockCreditForOneClick",
+      "path": "/api/ShopCenter/VerifyBlockCreditForOneClick"
+    }
+  ],
+  "Social": [
+    {
+      "method": "GET",
+      "name": "GetReceivedRelationRequests",
+      "path": "/api/Social/GetReceivedRelationRequests"
+    },
+    {
+      "method": "POST",
+      "name": "Accept",
+      "path": "/api/Social/Accept"
+    }
+  ],
+  "System": [
+    {
+      "method": "GET",
+      "name": "IsServicesFaulty",
+      "path": "/api/System/IsServicesFaulty"
+    }
+  ],
+  "UserAddress": [
+    {
+      "method": "GET",
+      "name": "CheckResidence",
+      "path": "/api/UserAddress/CheckResidence"
+    },
+    {
+      "method": "GET",
+      "name": "GetAddress",
+      "path": "/api/UserAddress/GetAddress"
+    },
+    {
+      "method": "POST",
+      "name": "CreateAddress",
+      "path": "/api/UserAddress/CreateAddress"
+    },
+    {
+      "method": "POST",
+      "name": "DeleteAddress",
+      "path": "/api/UserAddress/DeleteAddress"
+    },
+    {
+      "method": "POST",
+      "name": "UpdateAddress",
+      "path": "/api/UserAddress/UpdateAddress"
+    }
+  ],
+  "Wallet": [
+    {
+      "method": "GET",
+      "name": "GetChildWalletAccountBill",
+      "path": "/api/Wallet/GetChildWalletAccountBill"
+    },
+    {
+      "method": "GET",
+      "name": "GetChildWalletCredit",
+      "path": "/api/Wallet/GetChildWalletCredit"
+    },
+    {
+      "method": "GET",
+      "name": "GetChildWalletCreditAggregator",
+      "path": "/api/Wallet/GetChildWalletCreditAggregator"
+    },
+    {
+      "method": "GET",
+      "name": "GetFamilyWalletAccountBill",
+      "path": "/api/Wallet/GetFamilyWalletAccountBill"
+    },
+    {
+      "method": "GET",
+      "name": "GetMyWalletAccountBill",
+      "path": "/api/Wallet/GetMyWalletAccountBill"
+    },
+    {
+      "method": "GET",
+      "name": "GetMyWalletCredit",
+      "path": "/api/Wallet/GetMyWalletCredit"
+    },
+    {
+      "method": "POST",
+      "name": "ConfirmPermission",
+      "path": "/api/Wallet/ConfirmPermission"
+    },
+    {
+      "method": "POST",
+      "name": "Deposit",
+      "path": "/api/Wallet/Deposit"
+    },
+    {
+      "method": "POST",
+      "name": "GrantMyChildPermission",
+      "path": "/api/Wallet/GrantMyChildPermission"
+    },
+    {
+      "method": "POST",
+      "name": "IsExistPermission",
+      "path": "/api/Wallet/IsExistPermission"
+    },
+    {
+      "method": "POST",
+      "name": "RequestPermission",
+      "path": "/api/Wallet/RequestPermission"
+    },
+    {
+      "method": "POST",
+      "name": "TransferAllCreditToParentFromChildWallet",
+      "path": "/api/Wallet/TransferAllCreditToParentFromChildWallet"
+    },
+    {
+      "method": "POST",
+      "name": "TransferToParentFromChildWallet",
+      "path": "/api/Wallet/TransferToParentFromChildWallet"
+    },
+    {
+      "method": "POST",
+      "name": "TransferToRelation",
+      "path": "/api/Wallet/TransferToRelation"
+    },
+    {
+      "method": "POST",
+      "name": "VerifyTransferToRelation",
+      "path": "/api/Wallet/VerifyTransferToRelation"
+    }
+  ],
+  "Attachment": [
+    {
+      "method": "POST",
+      "name": "PrepareForAuthorization",
+      "path": "/api/Attachment/PrepareForAuthorization"
+    }
+  ],
+  "ClientMessage": [
+    {
+      "method": "POST",
+      "name": "Create",
+      "path": "/api/ClientMessage/Create"
+    }
+  ],
+  "Device": [
+    {
+      "method": "POST",
+      "name": "ForeignServiceAutoLogin",
+      "path": "/api/Device/ForeignServiceAutoLogin"
+    },
+    {
+      "method": "POST",
+      "name": "Handshake",
+      "path": "/api/Device/Handshake"
+    },
+    {
+      "method": "POST",
+      "name": "Register",
+      "path": "/api/Device/Register"
+    },
+    {
+      "method": "POST",
+      "name": "ZybankHandshake",
+      "path": "/api/Device/ZybankHandshake"
+    }
+  ],
+  "Encryption": [
+    {
+      "method": "POST",
+      "name": "Encrypt",
+      "path": "/api/Encryption/Encrypt"
+    }
+  ],
+  "VideoBanking": [
+    {
+      "method": "POST",
+      "name": "GetVideoBankingLink",
+      "path": "/api/VideoBanking/GetVideoBankingLink"
+    }
+  ]
+}

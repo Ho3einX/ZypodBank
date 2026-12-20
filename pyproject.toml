@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "zypodbank"
+version = "0.1.0"
+description = "کلاینت async و پرسرعت پایتون برای API اپلیکیشن زیپاد (بانک کودک و نوجوان پاسارگاد)"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Ho3einX" }]
+keywords = ["zypod", "pasargad", "bank", "async", "api", "iran"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Framework :: AsyncIO",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+dependencies = [
+    "httpx[http2]>=0.24",
+]
+
+[project.optional-dependencies]
+crypto = ["pycryptodome>=3.18"]
+dev = ["pytest>=7", "pytest-asyncio>=0.21", "respx>=0.20"]
+
+[project.urls]
+Homepage = "https://github.com/Ho3einX/ZypodBank"
+Repository = "https://github.com/Ho3einX/ZypodBank"
+
+[tool.setuptools]
+packages = ["zypodbank"]
+
+[tool.setuptools.package-data]
+zypodbank = ["resources/*.png"]

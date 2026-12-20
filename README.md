@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src=".github/zypod.png" alt="Zypod" width="120" height="120" />
+<img src=".github/banner.png" alt="ZypodPy" width="100%" />
 
-<h1>ZypodBank</h1>
+<br/><br/>
 
 <b>کلاینت async و پرسرعت پایتون برای API اپلیکیشن زیپاد</b>
 <br/>
